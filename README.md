@@ -20,7 +20,7 @@ I'm an AI Engineer and MS Computer Graphics student passionate about building in
 
 ### 🌱 Interests
 
-I'm particularly interested in the future of intelligent 3D systems, where AI can understand, generate, and interact with virtual environments. My goal is to build technologies that make human-computer interaction more natural, immersive, and impactful.
+I'm particularly interested in the future of intelligent systems, where AI can understand, generate, and interact with virtual environments. My goal is to build technologies that make human-computer interaction more natural, immersive, and impactful.
 
 Thanks for stopping by! Feel free to explore my repositories, and if you'd like to collaborate on AI, graphics, or XR projects, I'd love to connect.
 
